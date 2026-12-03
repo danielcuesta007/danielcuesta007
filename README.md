@@ -7,6 +7,7 @@
 <p>
   <b>Now:</b> building <b>Obscure</b> with <b>MagCT</b> to help people speak freely ·
   shipping <b>Cadence</b>, open-source on-device dictation for Mac ·
+  building <b>Skeptic</b>, an open-source meta-harness for AI agents ·
   keeping <b>18 students</b> in school through Addisuna.
 </p>
 
