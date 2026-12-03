@@ -112,10 +112,10 @@ entirely on your Mac and works offline, in English and Spanish.
 
 ### [Skeptic](https://github.com/danielcuesta007/skeptic): your work, your memory, any AI
 
-**Pre-alpha.** A local-first tool for preparing handoffs between AI coding assistants,
-with portable Markdown knowledge. Real-project/provider acceptance is still in progress.
+**Pre-alpha.** An open-source meta-harness: when Claude hits its limit mid-task, Skeptic hands
+the same session to Codex, Hermes or Cursor Agent, and it carries on where you stopped.
 
-**[Explore Skeptic →](https://skeptic.pages.dev)** · `macOS` · `Python` · `Claude Code` · `Codex`
+**[Explore Skeptic →](https://skeptic.pages.dev)** · `macOS` · `Python` · `Claude Code` · `Codex` · `Hermes`
 
 </td>
 </tr>
