@@ -11,6 +11,19 @@
   keeping <b>18 students</b> in school through Addisuna.
 </p>
 
+### Featured projects
+
+<table width="100%" cellpadding="8" cellspacing="0">
+<tr>
+  <td width="50%" valign="top"><a href="https://github.com/danielcuesta007/skeptic"><img src="https://raw.githubusercontent.com/danielcuesta007/skeptic/main/assets/banner.png" alt="Skeptic: the meta-harness for your AI agents" width="100%"></a><br><sub><b>Skeptic</b> · open-source meta-harness: keep working when one AI hits its limit</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/danielcuesta007/cadence"><img src="https://raw.githubusercontent.com/danielcuesta007/cadence/main/assets/banner.png" alt="Cadence: private, on-device voice dictation for Mac" width="100%"></a><br><sub><b>Cadence</b> · private, on-device voice dictation for Mac</sub></td>
+</tr>
+<tr>
+  <td width="50%" valign="top"><a href="https://github.com/danielcuesta007/sophia"><img src="https://raw.githubusercontent.com/danielcuesta007/sophia/main/assets/banner.png" alt="Sophia: write clearly, keep every word your own" width="100%"></a><br><sub><b>Sophia</b> · local-first writing companion (preview)</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/danielcuesta007/ibmportfolio"><img src="https://raw.githubusercontent.com/danielcuesta007/ibmportfolio/main/assets/banner.png" alt="IBM Consulting EAI internship portfolio, Summer 2026" width="100%"></a><br><sub><b>IBM Consulting</b> · Summer 2026 internship portfolio</sub></td>
+</tr>
+</table>
+
 ### Teams & links
 
 <table width="100%" cellpadding="12" cellspacing="0">
