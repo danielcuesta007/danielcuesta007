@@ -13,30 +13,51 @@
 
 ## Portfolio
 
-One team product and one of my own, both built with AI coding agents (Claude Code, Codex): the problem, the
-decisions and what changed along the way.
+Two case studies: a team product and one of my own, both built with AI coding agents (Claude Code, Codex).
 
-### Obscure: private messages that look ordinary
+### 1. Obscure
 
-<a href="https://obscurelabs.ai"><img src="https://raw.githubusercontent.com/danielcuesta007/danielcuesta007/main/assets/portfolio-obscure.jpg" width="100%" alt="Three Obscure iPhone screens in testing: the welcome screen, writing a message, and adding the Obscure keyboard"></a>
+**Private messages that look like ordinary conversation.**<br>
+<sub>Product and engineering, Team MagCT · iPhone, Mac, Chrome · October 2026 to present · Private code</sub>
 
-- **My part:** product and engineering on Team MagCT. I run the repository, code review and releases.
-- **Problem:** an encrypted message can draw attention just by looking encrypted. Obscure carries it inside an ordinary-looking sentence instead.
-- **What feedback changed:** partner calls moved our focus to what a message says, not its metadata, and we rescoped the product around that.
-- **Design decisions:** write first, set up later. After log in you land in the chat, with setup kept to one line above it. An Obscure keyboard brings it into the apps people already use, so there is less copying and pasting.
-- **Where it is:** the site and waitlist are live, and the iPhone app is in testing. The code is private.
+<table width="100%" cellpadding="8" cellspacing="0">
+<tr>
+  <td width="33%" valign="top"><img src="https://raw.githubusercontent.com/danielcuesta007/danielcuesta007/main/assets/obscure-welcome.jpg" width="100%" alt="Obscure welcome screen"><br><b>1. One promise</b><br><sub>Say what it does, then two choices: create an account or log in.</sub></td>
+  <td width="33%" valign="top"><img src="https://raw.githubusercontent.com/danielcuesta007/danielcuesta007/main/assets/obscure-write.jpg" width="100%" alt="Obscure message screen with setup kept to one line at the top"><br><b>2. Write first</b><br><sub>Log in and you land in the chat. Setup waits in one line at the top.</sub></td>
+  <td width="33%" valign="top"><img src="https://raw.githubusercontent.com/danielcuesta007/danielcuesta007/main/assets/obscure-keyboard.jpg" width="100%" alt="Obscure keyboard setup screen"><br><b>3. Go where people talk</b><br><sub>A keyboard brings Obscure into the apps people already use.</sub></td>
+</tr>
+</table>
+
+<table width="100%" cellpadding="10" cellspacing="0">
+<tr>
+  <td width="50%" valign="top"><b>The problem</b><br>An encrypted message can draw attention just by looking encrypted. Obscure carries it inside an ordinary-looking sentence instead.</td>
+  <td width="50%" valign="top"><b>What feedback changed</b><br>Partner calls moved our focus to what a message says, not its metadata. We rescoped the product around that.</td>
+</tr>
+<tr>
+  <td width="50%" valign="top"><b>My part</b><br>Product and design decisions with the team, plus the repository, code review and releases.</td>
+  <td width="50%" valign="top"><b>Where it is</b><br>The site and waitlist are live. The apps are in testing.</td>
+</tr>
+</table>
 
 **[See Obscure →](https://obscurelabs.ai)**
 
-### Cadence: dictation that stays on your Mac
+### 2. Cadence
+
+**Dictation that stays on your Mac.**<br>
+<sub>Creator · Swift, Rust, Whisper · English and Spanish · Free and open source</sub>
 
 <a href="https://cadence-dictation.pages.dev"><img src="https://raw.githubusercontent.com/danielcuesta007/cadence/main/assets/demo.svg" width="100%" alt="Hold Right-Option, speak, release: Cadence types the words into the focused field"></a>
 
-- **My part:** creator, from the product idea to the interface and releases.
-- **Problem:** typing is slower than talking, and many dictation tools send your voice to a server.
-- **Design decisions:** one gesture (hold a key, speak, let go), a small pill that always shows what the app is doing, and a check that the text really landed before it says so.
-- **What feedback changed:** a friend said the download was too big, so I moved to a smaller speech model: 252 MB instead of 465 MB, with the same English error rate in our tests.
-- **Where it is:** free and open source, in English and Spanish.
+<table width="100%" cellpadding="10" cellspacing="0">
+<tr>
+  <td width="50%" valign="top"><b>The problem</b><br>Talking is faster than typing, but many dictation tools send your voice to a server.</td>
+  <td width="50%" valign="top"><b>What feedback changed</b><br>A friend said the download was too big. I moved to a smaller speech model: 252 MB instead of 465 MB, with the same English error rate in our tests.</td>
+</tr>
+<tr>
+  <td width="50%" valign="top"><b>Design decisions</b><br>One gesture: hold, speak, let go. A small pill shows what the app is doing, and it checks that the text landed before saying so.</td>
+  <td width="50%" valign="top"><b>Where it is</b><br>Released, with a one-line installer for Apple Silicon Macs.</td>
+</tr>
+</table>
 
 **[Try Cadence →](https://cadence-dictation.pages.dev)** · **[Read the code →](https://github.com/danielcuesta007/cadence)**
 
