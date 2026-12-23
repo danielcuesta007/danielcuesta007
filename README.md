@@ -13,7 +13,7 @@
 
 ## Portfolio
 
-Two products I design and build with AI coding agents (Claude Code, Codex): the problem, the
+One team product and one of my own, both built with AI coding agents (Claude Code, Codex): the problem, the
 decisions and what changed along the way.
 
 ### Obscure: private messages that look ordinary
