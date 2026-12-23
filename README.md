@@ -11,6 +11,35 @@
   keeping <b>18 students</b> in school through Addisuna.
 </p>
 
+## Portfolio
+
+Two products I design and build with AI coding agents (Claude Code, Codex): the problem, the
+decisions and what changed along the way.
+
+### Obscure: private messages that look ordinary
+
+<a href="https://obscurelabs.ai"><img src="https://raw.githubusercontent.com/danielcuesta007/danielcuesta007/main/assets/portfolio-obscure.jpg" width="100%" alt="Three Obscure iPhone screens in testing: the welcome screen, writing a message, and adding the Obscure keyboard"></a>
+
+- **My part:** product and engineering on Team MagCT. I run the repository, code review and releases.
+- **Problem:** an encrypted message can draw attention just by looking encrypted. Obscure carries it inside an ordinary-looking sentence instead.
+- **What feedback changed:** partner calls moved our focus to what a message says, not its metadata, and we rescoped the product around that.
+- **Design decisions:** write first, set up later. After log in you land in the chat, with setup kept to one line above it. An Obscure keyboard brings it into the apps people already use, so there is less copying and pasting.
+- **Where it is:** the site and waitlist are live, and the iPhone app is in testing. The code is private.
+
+**[See Obscure →](https://obscurelabs.ai)**
+
+### Cadence: dictation that stays on your Mac
+
+<a href="https://cadence-dictation.pages.dev"><img src="https://raw.githubusercontent.com/danielcuesta007/cadence/main/assets/demo.svg" width="100%" alt="Hold Right-Option, speak, release: Cadence types the words into the focused field"></a>
+
+- **My part:** creator, from the product idea to the interface and releases.
+- **Problem:** typing is slower than talking, and many dictation tools send your voice to a server.
+- **Design decisions:** one gesture (hold a key, speak, let go), a small pill that always shows what the app is doing, and a check that the text really landed before it says so.
+- **What feedback changed:** a friend said the download was too big, so I moved to a smaller speech model: 252 MB instead of 465 MB, with the same English error rate in our tests.
+- **Where it is:** free and open source, in English and Spanish.
+
+**[Try Cadence →](https://cadence-dictation.pages.dev)** · **[Read the code →](https://github.com/danielcuesta007/cadence)**
+
 ### Featured projects
 
 <table width="100%" cellpadding="8" cellspacing="0">
